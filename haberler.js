@@ -82,12 +82,12 @@ window.BULTEN = {
   /* ÖDÜL BAŞVURU TAKVİMİ (sayılardan bağımsız; her hafta resmî sayfalardan güncellenir) */
   oduller: [
     { ad: "PERYÖN İnsana Değer Ödülleri", kurum: "PERYÖN", kapsam: "Türkiye", bolge: "tr",
-      aciklama: "Türkiye İnsan Yönetimi Derneği'nin İK uygulamalarını ödüllendiren programı. Önce ön başvuru, ardından kesin başvuru dosyası teslim ediliyor; \"Değer Yaratan Uygulamalar\" kategorilerinde (Yetenek Yönetimi, Çalışan Deneyimi, Teknoloji ve İnsan, Gelişim ve Öğrenme Yönetimi gibi) jüri sunumu yapılıyor. Başvuru ücreti kategoriye, üyeliğe ve şirket ölçeğine göre değişiyor (ör. Değer Yaratan Uygulamalar kategorilerinde büyük şirketler için üye ücreti 84.500 TL + KDV; ayrıntılar PERYÖN'ün ödül kategorileri sayfasında). Tören Mart 2027'de.",
+      aciklama: "Türkiye İnsan Yönetimi Derneği'nin İK uygulamalarını ödüllendiren programı. Önce ön başvuru, ardından kesin başvuru dosyası teslim ediliyor; \"Değer Yaratan Uygulamalar\" kategorilerinde (Yetenek Yönetimi, Çalışan Deneyimi, Teknoloji ve İnsan, Gelişim ve Öğrenme Yönetimi gibi) jüri sunumu yapılıyor. Başvuru ücreti kategoriye, üyeliğe ve şirket ölçeğine göre değişiyor (ör. Değer Yaratan Uygulamalar kategorilerinde büyük şirketler için üye ücreti 84.500 TL + KDV; ayrıntılar PERYÖN'ün ödül kategorileri sayfasında). Ön başvurular 15 Aralık'a, kesin başvuru dosyası teslimi 15 Ocak 2027'ye kadar sürüyor; tören Mart 2027'de.",
       url: "https://peryon.org.tr/en_US/odul-takvimi", konular: ["ik", "tce"],
       tarihler: [
-        { etiket: "Ön başvuru (15 Kasım'da kapandı)", tarih: "2026-11-15" },
-        { etiket: "Kesin başvuru dosyası teslimi", tarih: "2026-12-25", sonTarih: true },
-        { etiket: "Jüri sunumları başlıyor", tarih: "2027-02-01" }
+        { etiket: "Ön başvuru son tarihi", tarih: "2026-12-15" },
+        { etiket: "Kesin başvuru dosyası teslimi", tarih: "2027-01-15", sonTarih: true },
+        { etiket: "Jüri sunumları (22 Mart'a kadar)", tarih: "2027-02-15" }
       ] },
     { ad: "Orta Doğu ve Kuzey Afrika Stevie Ödülleri 2027", kurum: "Stevie Awards", bolge: "dunya", kapsam: "Bölgesel · Türkiye dahil 17 ülke",
       aciklama: "Orta Doğu ve Kuzey Afrika'daki kurumlar için Stevie programı; Türkiye başvurabilen ülkeler arasında. Başvuru ücreti alınmıyor; kazananlar ücret ödüyor (29 Ekim'den sonra yapılan başvurularda 595 dolar). Son başvuru 26 Kasım.",
@@ -126,7 +126,7 @@ window.BULTEN = {
         { etiket: "Kazananlar açıklanıyor", tarih: "2027-07-15" }
       ] },
     { ad: "7. Uluslararası Kadın Dostu Markalar Farkındalık Ödülleri", kurum: "Kadın Dostu Markalar Platformu", kapsam: "Türkiye", bolge: "tr",
-      aciklama: "İK açısından en ilgili kategori \"Kadın İstihdamı ve İş Yaşamında Fırsat Eşitliği\"; \"Çeşitlilik, Kapsayıcılık ve İyilik Hali Uygulamaları\" kategorisi de var. Resmî sitede son başvuru günü 30 Kasım olarak duyuruluyor. Başvuru ücreti özel sektör için 35.000 TL + KDV. Ödül töreni 17 Mart 2027'de.",
+      aciklama: "İK açısından en ilgili kategori \"Kadın İstihdamı ve İş Yaşamında Fırsat Eşitliği\"; \"Çeşitlilik, Kapsayıcılık ve İyilik Hali Uygulamaları\" kategorisi de var. Resmî sitede son başvuru günü 30 Kasım olarak duyuruluyor. Başvuru ücreti özel sektör için 45.000 TL + KDV. Ödül töreni 17 Mart 2027'de.",
       url: "https://www.kadindostumarkalar.org/organizasyonlar/farkindalik-odulleri/hakkinda", konular: ["ik", "tce"],
       tarihler: [
         { etiket: "Son başvuru", tarih: "2026-11-30", sonTarih: true },
@@ -146,9 +146,156 @@ window.BULTEN = {
       url: "https://thehammersawards.com/", konular: ["isveren"], tarihler: [] }
   ],
 
-  siradaki: { no: 7, donem: "16–22 Kasım 2026", yayin: "22 Kasım Pazar" },
+  siradaki: { no: 8, donem: "7–13 Aralık 2026", yayin: "13 Aralık Pazar" },
 
   sayilar: [
+    {
+      no: 7,
+      donem: "30 Kasım – 6 Aralık 2026",
+      yayin: "6 Aralık 2026",
+      sonraki: "13 Aralık Pazar",
+      okuma: 4,
+
+      /* 1 · HAFTANIN ANA GELİŞMESİ */
+      ana: {
+        id: "ana", kategori: "fow", tarih: "3 Aralık", tur: "Haftanın konusu", okumaSuresi: 3,
+        baslik: "Dünya Ekonomik Forumu: 2032'ye kadar çalışanların temel becerilerinin %40'ı değişecek; her 100 çalışandan 14'ünün ihtiyaç duyduğu eğitime ulaşamaması bekleniyor",
+        ozet: "Dünya Ekonomik Forumu (WEF), 3 Aralık'ta yayımladığı İşlerin Geleceği Raporu 2027'de (Future of Jobs Report 2027) 1.500'den fazla işverenin 2027–2032 dönemine ilişkin beklentilerini derledi. İşverenler, çalışanların temel becerilerinin yaklaşık %40'ının 2032'ye kadar değişmesini bekliyor. Rapora göre bu dönemde her 100 çalışandan 64'ünün eğitime ihtiyacı olacak; ancak 14'ünün ihtiyaç duyduğu eğitime ulaşamaması bekleniyor. İşverenler aynı dönemde dünyada net 89 milyon iş artışı öngörüyor.",
+        bolumler: [
+          { baslik: "Neler açıklandı?", maddeler: [
+            "Rapor, 28 sektörde ve 55 ekonomide 24 milyondan fazla çalışanı temsil eden işverenlerle yapılan Future of Jobs Survey 2026'ya dayanıyor. 2027–2032 döneminde 217 milyon iş yaratılması ve 128 milyon işin ortadan kalkması bekleniyor.",
+            "Eğitime ihtiyaç duyacak 64 çalışandan 31'inin mevcut rolünde beceri geliştirmesi, 19'unun yeni bir role yönlendirilmesi bekleniyor. İhtiyaç duyduğu eğitime ulaşamaması beklenenlerin sayısı 2025 raporunda 100'de 11'di.",
+            "Rapora göre bugünün temel becerileri arasında yapay zekâ okuryazarlığı ilk sırada; ilk 10 temel becerinin 7'si teknik olmayan beceriler. Azalan rollerden büyüyen rollere geçişi en çok merak ve yaşam boyu öğrenme, yaratıcı düşünme ve analitik düşünme kolaylaştırıyor.",
+            "İşverenlerin yaklaşık 10'da 6'sı işleri yeniden tasarlamayı, yarısı çalışanları azalan rollerden büyüyen rollere geçirmeyi planlıyor. Yaklaşık yarısı kariyerinin başındaki çalışanları giderek daha önemli görüyor."
+          ]},
+          { baslik: "Perakendeyi doğrudan ilgilendiren bulgular", maddeler: [
+            "Sayı olarak en büyük düşüş kasiyerlerde bekleniyor (11 milyon); onları stok kayıt elemanları ve idari asistanlar (5'er milyon) izliyor.",
+            "Rapora göre kasiyerlere en çok benzeyen roller arasında işverenlerin büyümesini beklediği bir rol yok. Genel olarak, azalan bir rolden büyüyen bir role geçiş yollarının yaklaşık 10'da 6'sı tamamen farklı bir alana geçmeyi gerektiriyor."
+          ]},
+          { baslik: "Önceki sayılarla bağlantı", maddeler: [
+            "Bu bültenin 6. sayısında Gartner'ın yapay zekânın 2030'a kadar dünyada net 1,7 milyon iş ekleyeceği tahminini yazmıştık. WEF de yapay zekânın iş sayısına etkisini sınırlı ama olumlu görüyor: yaklaşık 19 milyon iş yaratması, 18 milyon işi ortadan kaldırması bekleniyor. Raporda çalışma çağındaki nüfusun artması (net 11 milyon) ve enerjiyle ilgili eğilimler (net 10 milyon) daha fazla iş ekliyor.",
+            "5. sayıda ABD'de yapay zekâ gerekçesiyle açıklanan işten çıkarmaların Ekim'de yılın en düşük aylık düzeyine (1.265) indiğini yazmıştık; Challenger, Gray & Christmas'ın 3 Aralık'ta yayımladığı rapora göre bu rakam Kasım'da 20.992'ye çıktı ve ayın toplam işten çıkarmalarının %28'ini oluşturdu."
+          ]},
+          { baslik: "Dikkat edilecek noktalar", maddeler: [
+            "Rakamlar işverenlerin beklentilerine dayanan bir tahmin; gerçekleşmiş değişimi göstermiyor.",
+            "Toplamlar dünya genelini yansıtıyor; raporda 55 ekonomi için ayrı ekonomi profilleri de yer alıyor.",
+            "Challenger rakamları şirketlerin kamuya açıkladığı işten çıkarma planlarına ve şirketlerin kendi belirttiği gerekçelere dayanıyor."
+          ]}
+        ],
+        not: "Beceri geliştirme (upskilling): Çalışanın mevcut rolünde yeni beceriler kazanması. Yeniden beceri kazandırma (reskilling): Çalışanın farklı bir role geçebilmesi için eğitilmesi.",
+        kapak: { gorsel: "kapak-sayi7.jpg", gorselAciklama: "Alçak, mercan rengi bir platformdan yüksek, mavi bir platforma doğru yükselen yeşil kare basamaklar; basamaklardan biri kesikli çizgiyle boş bırakılmış. Alçak platformda, basamaklardan birinde ve yüksek platformda birer sade insan figürü; üstte beyaz bir kartta açık bir kitap simgesi" },
+        kaynaklar: [
+          { ad: "Dünya Ekonomik Forumu · Basın bülteni", url: "https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032", tip: "resmi" },
+          { ad: "Dünya Ekonomik Forumu · Rapor sayfası", url: "https://www.weforum.org/publications/the-future-of-jobs-report-2027", tip: "resmi" },
+          { ad: "People Matters · Haber", url: "https://me.peoplemattersglobal.com/news/ai-and-emerging-tech/89-million-net-new-jobs-expected-by-2032-but-skills-gap-threatens-workforce-transition-wef-53745", tip: "ikinci" },
+          { ad: "Challenger, Gray & Christmas · Kasım 2026 raporu", url: "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/", tip: "resmi" }
+        ]
+      },
+
+      /* 2 · HAFTALIK GÜNDEM */
+      haberler: [
+        {
+          id: "h1", kategori: "fow", tarih: "2 Aralık", tur: "Düzenleme · Türkiye",
+          baslik: "2027 asgari ücreti için Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta yapıyor",
+          ozet: "Çalışma ve Sosyal Güvenlik Bakanlığı, 2027'de uygulanacak asgari ücreti belirleyecek Asgari Ücret Tespit Komisyonu'nun ilk toplantısının 9 Aralık Çarşamba günü saat 11.00'de Bakanlıkta yapılacağını duyurdu. Toplantıya işçi tarafını temsilen TÜRK-İŞ, işveren tarafını temsilen TİSK davet edildi.",
+          ek: "Ekonomi Gazetesi'nin haberine göre komisyon hükümet, işveren ve işçi taraflarından beşer üyeyle toplam 15 üyeden oluşuyor ve 10 üyeyle toplanıp karar alabiliyor; asgari ücretin yasal olarak 31 Aralık'a kadar belirlenmesi gerekiyor. NTV'nin haberine göre TÜRK-İŞ, komisyona katılıp katılmama kararını 9 Aralık'ta toplayacağı Başkanlar Kurulu'nda değerlendirecek.",
+          kaynaklar: [
+            { ad: "Bloomberg HT · Haber", url: "https://www.bloomberght.com/asgari-ucret-toplantisinin-ilk-tarihi-belli-oldu-3796295", tip: "ikinci" },
+            { ad: "Ekonomi Gazetesi · Haber", url: "https://www.ekonomigazetesi.com/ekonomi/asgari-ucret-tespit-komisyonu-9-aralikta-toplanacak-93582", tip: "ikinci" },
+            { ad: "NTV · Haber", url: "https://www.ntv.com.tr/ntvpara/turk-is-asgari-ucret-komisyonu-icin-kararini-verecek-1753773", tip: "ikinci" }
+          ]
+        },
+        {
+          id: "h2", kategori: "ai-hr", tarih: "24 Kasım", tur: "Araştırma · Türkiye", gecenHafta: true,
+          baslik: "PERYÖN ve CBOT: Türkiye'de çalışanların %13'ü yapay zekâ yüzünden işini kaybetmekten rahatsız; %47'si performans beklentilerinin belirgin biçimde yükseldiğini söylüyor",
+          ozet: "PERYÖN (Türkiye İnsan Yönetimi Derneği) ile yapay zekâ şirketi CBOT'un Nisan–Ağustos 2026'da dokuz sektörden ve farklı yönetim kademelerinden profesyonellerle yaptığı YAPES (Yapay Zekâ Algı ve Psikolojik Etki Skoru) araştırmasına göre katılımcıların %13'ü yapay zekâ nedeniyle işini kaybetme ihtimalinden psikolojik rahatsızlık duyuyor. Buna karşılık %47'si performans beklentilerinin belirgin şekilde yükseldiğini, %42'si daha hızlı ve yoğun çalışmak zorunda kaldığını, %37'si zihinsel yorgunluğunun arttığını söylüyor.",
+          ek: "Katılımcıların %78'i yapay zekâyı yetkinliklerini güçlendiren bir araç olarak görüyor. Kaygıyı baskın duygu olarak tanımlayanlar uzmanlarda %34, üst düzey yöneticilerde %23, C-Level'da %3. Yapay zekâ destekli performans ölçümlerini adil ve şeffaf bulanlar %23; son altı ayda hiç yapay zekâ eğitimi almayanlar %46. Kurumlarında en çok eksikliğini hissettikleri konular net yapay zekâ politikaları (%43), eğitim (%41) ve yapay zekâya uygun iş tasarımı (%39). PERYÖN Yönetim Kurulu Başkanı: \"Yapay zekâ dönüşümünün başarısını yalnızca verimlilikle ölçemeyiz.\"",
+          not: "Araştırmanın ölçüm modeli ve yöntemi CBOT'a ait. Haberlerde katılımcı sayısı ve dokuz sektörün hangileri olduğu yer almıyor.",
+          kaynaklar: [
+            { ad: "Ticaret Gazetesi · Haber", url: "https://ticaretgazetesi.com.tr/2026/11/24/calisanlar-yapay-zekadan-islerini-kaybetmekten-degil-artan-is-yukunden-endise-ediyor/", tip: "ikinci" },
+            { ad: "Karar · Haber", url: "https://www.karar.com/teknoloji-haberleri/yapay-zeka-issizlik-yaratir-mi-yapay-zeka-is-sektorlerini-nasil-2087236", tip: "ikinci" }
+          ]
+        },
+        {
+          id: "h3", kategori: "rapor", tarih: "30 Kasım", tur: "Veri · Türkiye",
+          baslik: "TÜİK: Türkiye'de işsizlik Ekim'de %8,3'e indi; atıl işgücü oranı %31,6'ya yükseldi",
+          ozet: "TÜİK'in 30 Kasım'da açıkladığı Ekim 2026 işgücü istatistiklerine göre mevsim etkilerinden arındırılmış işsizlik oranı bir önceki aya göre 0,1 puan düşerek %8,3'e indi; istihdam edilenlerin sayısı 131 bin kişi artarak 32 milyon 582 bine, istihdam oranı %48,5'e çıktı. Buna karşın işsizlerin yanında eksik çalışanları ve çalışmaya hazır olup iş aramayanları da kapsayan atıl işgücü oranı 0,4 puan artarak %31,6 oldu.",
+          ek: "15–24 yaş grubunda işsizlik oranı 0,5 puan düşerek %14,4 oldu; bu oran genç kadınlarda %22,3, genç erkeklerde %10,5. İşgücüne katılım oranı kadınlarda %35,5, erkeklerde %70,6. Mevsim ve takvim etkilerinden arındırılmış ortalama haftalık fiili çalışma süresi 0,5 saat azalarak 41,8 saat oldu.",
+          not: "Atıl işgücü: İşsizlerin yanında, daha fazla çalışmak isteyip yeterli saat çalışamayanları ve iş aramadığı hâlde çalışmaya hazır olanları da kapsayan geniş ölçü.",
+          kaynaklar: [
+            { ad: "Strateji ve Bütçe Başkanlığı · Ekim 2026 işgücü değerlendirmesi", url: "https://www.sbb.gov.tr/2026-yili-ekim-ayi-isgucu-piyasasi-gelismeleri-aciklandi/", tip: "resmi" },
+            { ad: "Forbes Türkiye · Haber", url: "https://www.forbes.com.tr/ekonomi/issizlik-gerilerken-atil-is-gucu-orani-yukseliyor-tuik-ekim-ayi-isszilik-oranlari", tip: "ikinci" }
+          ]
+        },
+        {
+          id: "h4", kategori: "ai-hr", tarih: "3 Aralık", tur: "Araştırma",
+          baslik: "Paychex: İK işlerinde yapay zekâ kullanan ABD'li yöneticilerin üçte birinden fazlasının yapay zekâ için bir yönetişim uygulaması yok",
+          ozet: "Bordro ve İK hizmetleri şirketi Paychex'in 600 ABD'li iş ve İK yöneticisiyle yaptığı ankete göre İK işlerinde yapay zekâ kullanan yöneticilerin üçte birinden fazlası, yapay zekâ kullanımına yönelik bir yönetişim uygulamasına (kurallar, sorumluluklar ve denetim) sahip değil ve bunu değerlendirmiyor da. Bu yöneticilerin %51'i yönetişimin gerekli olmadığını ya da kendileri için geçerli olmadığını, %22'si bu konudan kimsenin sorumlu olmadığını söylüyor.",
+          ek: "100–1.000 çalışanlı orta ölçekli şirketlerin %70'i İK işlerinde yapay zekâ kullanıyor. Yapay zekâ kullanan yöneticilerin %57'si yapay zekânın en çok bordro, vergi ve ücret mevzuatına uyumda yardımcı olduğunu söylüyor.",
+          not: "Anketi bordro ve İK hizmetleri satan bir şirket yaptı. 4–23 Eylül 2026'da 5–1.000 çalışanlı ABD şirketlerinden 600 iş ve İK yöneticisiyle çevrim içi yapıldı; sonuçlar şirket büyüklüğüne göre ağırlıklandırıldı.",
+          kaynaklar: [
+            { ad: "Paychex · Basın bülteni", url: "https://www.paychex.com/newsroom/news-releases/paychex-study-human-expertise-matters-in-ai-driven-hr", tip: "resmi" }
+          ]
+        }
+      ],
+
+      /* 3 · SEKTÖREL GÖZLEM (editoryal yorum, haber değil) */
+      sinyal: {
+        baslik: "Kullanım hızlı, kural yavaş",
+        ingilizce: "AI Use Outpaces AI Rules",
+        metin: "Bu haftanın iki araştırması aynı boşluğu gösteriyor. PERYÖN ve CBOT'un Türkiye araştırmasında çalışanlar, kurumlarında en çok net yapay zekâ politikalarının ve eğitimin eksikliğini hissettiklerini söylüyor; yapay zekâ destekli performans ölçümlerini adil ve şeffaf bulanlar da azınlıkta. Paychex'in ABD'li işletme yöneticileriyle yaptığı ankette ise İK işlerinde yapay zekâ kullanan yöneticilerin önemli bir kısmının bu kullanımı yönetecek bir kuralı ya da sorumlusu yok; bir kısmı buna gerek de görmüyor. Biri çalışanların, diğeri yöneticilerin gözünden yapılan bu iki araştırma birlikte okunduğunda, yapay zekânın işe girişinin onu düzenleyen kurallardan önde gittiği görülüyor. Türkiye araştırmasında baskının iş kaybı korkusundan çok artan iş yükü ve performans beklentisinden geldiğinin söylenmesi, bu kuralların yalnızca veri ve güvenliği değil, iş yükünü ve performansın nasıl ölçüleceğini de kapsaması gerekebileceğini düşündürüyor.",
+        once: { ad: "Önce araç", metin: "Yapay zekâ araçları ekiplerin ve yöneticilerin kendi tercihiyle işe girer; kullanım hızla yayılır." },
+        sonra: { ad: "Sonra kural", metin: "Kimin sorumlu olduğu, performansın nasıl ölçüleceği ve hangi eğitimin verileceği sonradan sorulur." },
+        dayanak: ["h2", "h4"]
+      },
+
+      /* 4 · SAYILARLA GÜNDEM */
+      veri: {
+        id: "veri", kategori: "ta", tarih: "1 Aralık", tur: "Araştırma",
+        deger: "%30",
+        baslik: "Lumina Foundation ve Gallup: ABD'li işverenlerin yalnızca %30'u, giriş seviyesindeki adaylarda yapay zekâ araçlarını etkili kullanmayı \"çok önemli\" buluyor",
+        metin: "Lumina Foundation ve Gallup'un işe alım kararı veren 2.500 ABD'li işverenle yaptığı araştırmada, giriş seviyesindeki adaylarda aranan sekiz beceri arasında yapay zekâ araçlarını etkili kullanma %30'la son sırada çıktı; iletişim %83'le ilk sırada. İşverenlerin üçte ikisi yapay zekânın giriş seviyesinde aradıkları becerileri değiştirdiğini söylüyor.",
+        karsilastirma: [
+          { etiket: "İletişimi \"çok önemli\" bulanlar (%83)", deger: 83 },
+          { etiket: "Eleştirel düşünmeyi \"çok önemli\" bulanlar (%68, 3. sırada)", deger: 68 },
+          { etiket: "Yapay zekâ araçlarını etkili kullanmayı \"çok önemli\" bulanlar (%30)", deger: 30 }
+        ],
+        orneklem: "İşe alım kararı veren 2.500 ABD'li işveren (5–18 Ağustos 2026, gönüllü katılımlı çevrim içi panel)",
+        ozet: "Araştırmada öne çıkanlar:",
+        maddeler: [
+          "İşverenlerin %48'i eleştirel düşünmede güçlü giriş seviyesi adayları bulmanın zor olduğunu söylüyor; bulunması en zor beceri bu.",
+          "İşverenlerin %34'ü yapay zekânın giriş seviyesi işe alımlarını artırdığını, %23'ü azalttığını söylüyor; %42'sine göre bir etkisi yok.",
+          "İşverenlerin %48'i yapay zekâ nedeniyle üniversite diplomasının önümüzdeki beş yılda daha önemli, %26'sı daha önemsiz hâle geleceğini düşünüyor.",
+          "Örneklem gönüllü katılımlı bir panelden alındığı için Gallup hata payı hesaplamadı."
+        ],
+        kaynaklar: [
+          { ad: "Gallup · Araştırma", url: "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx", tip: "resmi" },
+          { ad: "HR Dive · Haber", url: "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/", tip: "ikinci" }
+        ]
+      },
+
+      /* 4b · SEKTÖRDEN (perakende ve iç giyim; herkese açık bilgi, yorum yok) */
+      sektorden: [],
+
+      /* 5 · YAKLAŞAN İK ETKİNLİKLERİ (tarihi geçenler sitede kendiliğinden gizlenir) */
+      etkinlikler: [
+        { ad: "5. Dijital İK Çağı Zirvesi", tur: "Zirve", baslangic: "2026-12-09", bitis: "2026-12-09", yer: "İstanbul · Sheraton Grand Ataşehir",
+          aciklama: "HRdergi'nin zirvesi; algoritmik kararlarda İK'nın rolü, insan verisi, beceri dönüşümü ve dijital çalışan deneyimi konuşulacak.",
+          url: "https://hrdergi.com/5-dijital-ik-cagi-zirvesi", konular: ["ik", "ai", "tce", "egitim"] },
+        { ad: "People Make the Brand 2026", tur: "Etkinlik", baslangic: "2026-12-10", bitis: "2026-12-10", yer: "Yer açıklanmadı · saat 09.30, kayıt çevrim içi",
+          aciklama: "HBR Türkiye'nin etkinliği; programda yapay zekâ ve kurumlar, CHRO rolünün dönüşümü, değişen değerler ve çalışan değer önermesinin (EVP) bugün nasıl anlatılacağı gibi oturumlar var.",
+          url: "https://event.hbrturkiye.com/register/people-make-the-brand-2026", konular: ["liderlik", "ai", "tce"] },
+        { ad: "Secretcv HR Summit · İK'nın Yıldızları Ödül Töreni", tur: "Zirve", baslangic: "2027-01-14", bitis: "2027-01-14", yer: "İstanbul · QNB Türkiye Kristal Kule",
+          aciklama: "Secretcv Group'un İK zirvesi ve \"İK'nın Yıldızları\" ödül töreni. Bu yılın programı henüz açıklanmadı.",
+          url: "https://secretcvhrsummit.com/", konular: ["ik"] },
+        { ad: "9. Çalışan Deneyimi Zirvesi", tur: "Zirve", baslangic: "2027-03-24", bitis: "2027-03-24", yer: "İstanbul · Sheraton Grand Ataşehir",
+          aciklama: "HRdergi'nin zirvesi; kişiselleştirilmiş çalışan deneyiminin şirketlerde nasıl somutlaştığı, yeni nesil yaklaşımlar ve 2027'nin öne çıkan İK trendleri konuşulacak.",
+          url: "https://hrdergi.com/9-calisan-deneyimi-zirvesi", konular: ["tce", "ik"] },
+        { ad: "Global HR Summit 2027", tur: "Zirve", baslangic: "2027-05-04", bitis: "2027-05-05", yer: "İstanbul · Mandarin Oriental Bosphorus",
+          aciklama: "\"İnsan, Teknoloji ve İşin Yeni Dönemi\" temalı zirvenin yedinci buluşması; liderlik, işin geleceği ve dijital, çalışan bağlılığı, kurum kültürü ve işveren markası ile sürdürülebilirlik ve kurumsal iyi oluş başlıklarında oturumlar var.",
+          url: "https://globalhrsummit.org/en", konular: ["ik", "liderlik", "tce", "isveren"] }
+      ]
+    },
     {
       no: 6,
       donem: "9–15 Kasım 2026",
