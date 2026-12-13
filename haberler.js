@@ -82,12 +82,12 @@ window.BULTEN = {
   /* ÖDÜL BAŞVURU TAKVİMİ (sayılardan bağımsız; her hafta resmî sayfalardan güncellenir) */
   oduller: [
     { ad: "PERYÖN İnsana Değer Ödülleri", kurum: "PERYÖN", kapsam: "Türkiye", bolge: "tr",
-      aciklama: "Türkiye İnsan Yönetimi Derneği'nin İK uygulamalarını ödüllendiren programı. Önce ön başvuru, ardından kesin başvuru dosyası teslim ediliyor; \"Değer Yaratan Uygulamalar\" kategorilerinde (Yetenek Yönetimi, Çalışan Deneyimi, Teknoloji ve İnsan, Gelişim ve Öğrenme Yönetimi gibi) jüri sunumu yapılıyor. Başvuru ücreti kategoriye, üyeliğe ve şirket ölçeğine göre değişiyor (ör. Değer Yaratan Uygulamalar kategorilerinde büyük şirketler için üye ücreti 84.500 TL + KDV; ayrıntılar PERYÖN'ün ödül kategorileri sayfasında). Ön başvurular 15 Aralık'a, kesin başvuru dosyası teslimi 15 Ocak 2027'ye kadar sürüyor; tören Mart 2027'de.",
+      aciklama: "Türkiye İnsan Yönetimi Derneği'nin İK uygulamalarını ödüllendiren programı. Önce ön başvuru, ardından kesin başvuru dosyası teslim ediliyor; \"Değer Yaratan Uygulamalar\" kategorilerinde (Yetenek Yönetimi, Çalışan Deneyimi, Teknoloji ve İnsan, Gelişim ve Öğrenme Yönetimi gibi) jüri sunumu yapılıyor. Başvuru ücreti üyeliğe ve şirket ölçeğine göre değişiyor (ör. Değer Yaratan Uygulamalar kategorilerinde büyük şirketler için üye ücreti 84.500 TL + KDV; ayrıntılar PERYÖN'ün ödül kategorileri sayfasında). Ön başvurular 15 Aralık'a, kesin başvuru dosyası teslimi 15 Ocak 2027'ye kadar sürüyor; tören Mart 2027'de.",
       url: "https://peryon.org.tr/en_US/odul-takvimi", konular: ["ik", "tce"],
       tarihler: [
         { etiket: "Ön başvuru son tarihi", tarih: "2026-12-15" },
         { etiket: "Kesin başvuru dosyası teslimi", tarih: "2027-01-15", sonTarih: true },
-        { etiket: "Jüri sunumları (22 Mart'a kadar)", tarih: "2027-02-15" }
+        { etiket: "Jüri sunumları başlıyor (22 Mart'a kadar sürüyor)", tarih: "2027-02-15" }
       ] },
     { ad: "Orta Doğu ve Kuzey Afrika Stevie Ödülleri 2027", kurum: "Stevie Awards", bolge: "dunya", kapsam: "Bölgesel · Türkiye dahil 17 ülke",
       aciklama: "Orta Doğu ve Kuzey Afrika'daki kurumlar için Stevie programı; Türkiye başvurabilen ülkeler arasında. Başvuru ücreti alınmıyor; kazananlar ücret ödüyor (29 Ekim'den sonra yapılan başvurularda 595 dolar). Son başvuru 26 Kasım.",
@@ -98,7 +98,7 @@ window.BULTEN = {
         { etiket: "Kazananlar açıklanıyor", tarih: "2027-02-18" }
       ] },
     { ad: "Brandon Hall HCM Excellence Awards 2027", kurum: "Brandon Hall Group", bolge: "dunya", kapsam: "Dünya",
-      aciklama: "2026 program alanları: öğrenme ve gelişim, yetenek yönetimi, işe alım, liderlik gelişimi, İK, satış performansı, çeşitlilik, eşitlik ve kapsayıcılık, işin geleceği. 2027 kategori listesi henüz yayımlanmadı. Başvuru başına ücret 575 dolar.",
+      aciklama: "2027 programının kategorileri yayımlandı; sekiz alanda toplanıyor: öğrenme ve gelişim, yetenek yönetimi, işe alım, liderlik gelişimi, İK, satış performansı, çeşitlilik, eşitlik ve kapsayıcılık, işin geleceği. Yeni kategoriler arasında \"Best Leadership Development for AI Transformation\" (yapay zekâ dönüşümü için en iyi liderlik gelişimi) var. Başvuru başına ücret 575 dolar.",
       url: "https://excellenceawards.brandonhall.com/hcm/", konular: ["egitim", "ik", "liderlik"],
       tarihler: [
         { etiket: "Başvurular açılıyor", tarih: "2027-01-04" },
@@ -146,9 +146,177 @@ window.BULTEN = {
       url: "https://thehammersawards.com/", konular: ["isveren"], tarihler: [] }
   ],
 
-  siradaki: { no: 8, donem: "7–13 Aralık 2026", yayin: "13 Aralık Pazar" },
+  siradaki: { no: 9, donem: "14–20 Aralık 2026", yayin: "20 Aralık Pazar" },
 
   sayilar: [
+    {
+      no: 8,
+      donem: "7–13 Aralık 2026",
+      yayin: "13 Aralık 2026",
+      sonraki: "20 Aralık Pazar",
+      okuma: 4,
+
+      /* 1 · HAFTANIN ANA GELİŞMESİ */
+      ana: {
+        id: "ana", kategori: "fow", tarih: "9 Aralık", tur: "Haftanın konusu", okumaSuresi: 3,
+        baslik: "EY: Çalışanların %95'i işte yapay zekâ kullanıyor, ama işin yapay zekâya göre yeniden düzenlendiğini görenler %35",
+        ozet: "EY'nin 9 Aralık'ta yayımladığı 2026 Work Reimagined (İşi Yeniden Düşünmek) araştırmasına göre 70'ten fazla ülkede ve 19 sektörde ankete katılan 21.500 çalışanın %95'i işte yapay zekâ kullanıyor; her gün kullananların oranı %68'e çıktı. Buna karşın iş akışlarının yapay zekâyla birlikte yeniden tasarlandığını gören çalışanlar %35'te kalıyor. Çalışanların %58'i, yapay zekâ ajanlarının yaptığı işi kontrol etmenin, işi kendilerinin yapmasından daha fazla çaba gerektirdiğini düşünüyor.",
+        bolumler: [
+          { baslik: "Neler açıklandı?", maddeler: [
+            "İşte yapay zekâ kullananların oranı 2024'te %75'ti; her gün kullananlar aynı dönemde %23'ten %68'e çıktı.",
+            "Çalışanların %63'ü, yapay zekânın tam değerini görebilmek için kurumlarının iş yapış biçimini hâlâ yeniden tasarlaması gerektiğini söylüyor. Kurumunun yapay zekâ vizyonunu ve stratejisini anladığını söyleyenler %46.",
+            "Çalışanların %69'u yapay zekâ kullanımında kota ya da maliyet sınırlarıyla karşılaşıyor. %68'i sürekli yapay zekâ eğitimine ihtiyaç olduğunu kabul ediyor, ancak buna düzenli olarak yeterli zaman bulabilenler %50.",
+            "Mevcut becerilerinin üç yıl sonra da geçerli olacağına güvenenlerin oranı 2025'teki %76'dan %70'e indi."
+          ]},
+          { baslik: "Destek alanla almayan arasındaki fark", maddeler: [
+            "EY, kurumundan en çok destek aldığını söyleyen çalışanları (en üstteki %18) en az destek alanlarla (en alttaki %19) karşılaştırdı. Yapay zekânın etkinliğini artırdığını söyleyenler ilk grupta %90, ikinci grupta %45.",
+            "En çok destek alan grubun %85'i de son 12 ayda en az bir riskli yapay zekâ davranışında bulunduğunu söylüyor (ör. iş için kişisel yapay zekâ hesabı kullanmak)."
+          ]},
+          { baslik: "Önceki sayılarla bağlantı", maddeler: [
+            "Bu bültenin 7. sayısında PERYÖN ve CBOT'un Türkiye araştırmasında çalışanların kurumlarında en çok net yapay zekâ politikalarının, eğitimin ve yapay zekâya uygun iş tasarımının eksikliğini hissettiğini yazmıştık. EY'nin 70'ten fazla ülkeyi kapsayan verisi de aynı yöne işaret ediyor: kullanım neredeyse herkese yayılmış, ama işin kendisini yeniden düzenlenmiş görenler üçte birin biraz üzerinde."
+          ]},
+          { baslik: "Dikkat edilecek noktalar", maddeler: [
+            "Rakamlar çalışanların kendi beyanına dayanıyor; ölçülmüş verimlilik değil.",
+            "Araştırmayı danışmanlık hizmeti veren EY yaptı. The Register, iş akışlarını yeniden tasarlama işinin danışmanlık şirketleri için yeni bir gelir kaynağı olabileceğine dikkat çekiyor.",
+            "Basın bülteninde ülke ya da sektör kırılımı yer almıyor."
+          ]}
+        ],
+        not: "Yapay zekâ ajanı: Kendisine verilen bir görevi birkaç adımda, kısmen kendi başına yürüten yapay zekâ yazılımı. İş akışını yeniden tasarlamak: Yapay zekâyı mevcut işin üstüne eklemek yerine işin adımlarını, rolleri ve kimin neyi kontrol edeceğini yapay zekâya göre baştan düzenlemek.",
+        kapak: { gorsel: "kapak-sayi8.jpg", gorselAciklama: "Mercan rengi bir başlangıç kutusundan çıkan, kesikli ve kıvrımlı bir çizgiyle birbirine bağlanmış dört beyaz iş kartı; her kartın köşesinde mor bir yapay zekâ yıldızı. Kartların üstünde büyüteç tutan sade bir insan figürü bir kartı kontrol ediyor; son karttan çıkan düz yeşil bir ok, onay işaretli mavi bir kutuya uzanıyor" },
+        kaynaklar: [
+          { ad: "EY · Basın bülteni", url: "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned", tip: "resmi" },
+          { ad: "EY · Work Reimagined araştırma sayfası", url: "https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey", tip: "resmi" },
+          { ad: "The Register · Haber", url: "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621", tip: "ikinci" }
+        ]
+      },
+
+      /* 2 · HAFTALIK GÜNDEM */
+      haberler: [
+        {
+          id: "h1", kategori: "fow", tarih: "9 Aralık", tur: "Düzenleme · Türkiye",
+          baslik: "Asgari Ücret Tespit Komisyonu ilk toplantısını TÜRK-İŞ katılmadan yaptı; ikinci toplantı 15 Aralık'ta",
+          ozet: "2027'de uygulanacak asgari ücreti belirleyecek komisyon, ilk toplantısını 9 Aralık'ta Çalışma ve Sosyal Güvenlik Bakanlığı'nda hükümet ve işveren temsilcileriyle yaptı. İşçi tarafını temsil eden TÜRK-İŞ, komisyonun yapısına itiraz ederek toplantıya katılmadı; TÜRK-İŞ Genel Başkanı 2027 için net 46 bin liralık talebini açıkladı. Komisyonun ikinci toplantısı 15 Aralık Salı günü Bakanlıkta yapılacak.",
+          ek: "Milliyet Uzmanpara'nın haberine göre TÜRK-İŞ, işçi tarafı karşı çıksa bile asgari ücretin hükümet ve işveren temsilcilerinin oylarıyla belirlenebilmesine itiraz ediyor ve bu yapı değişmedikçe toplantılara katılmayacağını söylüyor; temmuzda altı aylık enflasyon kadar ara zam da talep ediyor. Çalışma ve Sosyal Güvenlik Bakanı, 46 bin lira sorulduğunda \"Rakam yok\" yanıtını verdi. Medyascope'un haberine göre Bakan hedefin, çalışanların beklentilerini ve işverenlerin koşullarını gözeten \"optimal nokta\" olduğunu söyledi; karara kadar yaklaşık dört toplantı yapılması, yeni asgari ücretin 31 Aralık'a kadar belirlenip 1 Ocak 2027'de yürürlüğe girmesi bekleniyor.",
+          kaynaklar: [
+            { ad: "Medyascope · Haber", url: "https://medyascope.tv/2026/12/09/asgari-ucret-tespit-komisyonunun-ilk-toplantisi-tamamlandi-ikincisi-15-aralikta/", tip: "ikinci" },
+            { ad: "Milliyet Uzmanpara · Haber", url: "https://uzmanpara.milliyet.com.tr/uzmanpara/asgari-ucret-icin-isciden-46-bin-tl-ve-ara-zam-talebi-7718345", tip: "ikinci" },
+            { ad: "Ekonomi Gazetesi · Haber (AA)", url: "https://www.ekonomigazetesi.com/ekonomi/asgari-ucret-tespit-komisyonunun-2-toplantisi-15-aralikta-94134", tip: "ikinci" }
+          ]
+        },
+        {
+          id: "h2", kategori: "ta", tarih: "10 Aralık", tur: "Düzenleme · Türkiye",
+          baslik: "Kadın, genç ve mesleki yeterlilik belgeli çalışanlar için istihdam teşviki 31 Aralık 2028'e uzatıldı",
+          ozet: "TBMM'de 3 Aralık'ta kabul edilen ve 10 Aralık'ta Resmî Gazete'de yayımlanan 7599 sayılı Kanun'la, İşsizlik Sigortası Kanunu'ndaki istihdam teşvikinin süresi 31 Aralık 2025'ten 31 Aralık 2028'e uzatıldı. Teşvik, kadınları, gençleri ve mesleki yeterlilik belgesi olanları işe alan işverenlerin sigorta priminin işveren payını, çalışanın durumuna göre 6 ila 54 ay boyunca İşsizlik Sigortası Fonu'ndan karşılıyor. Çalışma ve Sosyal Güvenlik Bakanı, 2027–2029 dönemi için yaklaşık 220,5 milyar lira kaynak ayrıldığını açıkladı.",
+          ek: "Cumhurbaşkanına tanınan süre uzatma yetkisinin son tarihi de 31 Aralık 2026'dan 31 Aralık 2029'a çıkarıldı; böylece teşvik gerekirse 2029 sonuna kadar uzatılabilecek.",
+          kaynaklar: [
+            { ad: "Para Ajansı · Haber", url: "https://paraajansi.com.tr/haber/kadin-ve-genc-istihdamina-2205-milyar-liralik-tesvik-sure-2028-sonuna-uzatildi-22232526h", tip: "ikinci" },
+            { ad: "Ekonomist · Haber", url: "https://www.ekonomist.com.tr/calisma-hayati-ve-sosyal-guvenlik/istihdam-tesvikleri-2028-sonuna-kadar-uzatildi-220-5-milyar-lira-kaynak-ayrildi-81806", tip: "ikinci" }
+          ]
+        },
+        {
+          id: "h3", kategori: "rapor", tarih: "7 Aralık", tur: "Araştırma · Türkiye",
+          baslik: "Yenibiriş araştırması: Çalışanlar 2027 için ortalama %42,4 zam istiyor, %30,2 bekliyor; %82,4'ü 2026'da ara zam almadı",
+          ozet: "İş ilanı platformu Yenibiriş'in 7 Aralık'ta paylaşılan Maaş ve Zam Beklentileri Araştırması'na göre çalışanlar 2027'de maaşlarına ortalama %42,4 zam yapılmasını istiyor, ancak gerçekleşmesini bekledikleri artış %30,2'de kalıyor. Katılımcıların %82,4'ü 2026'da ara zam almadığını söylüyor. Maaşından memnun olmadığında %54'ü daha yüksek maaş sunan bir işe geçmeyi, %25,6'sı ikinci bir iş ya da serbest çalışma aramayı düşünebileceğini belirtiyor.",
+          ek: "İkinci iş arayabileceğini söyleyenlerin oranı asgari ücretle çalışanlarda %32,4'e çıkıyor.",
+          not: "Araştırmayı bir iş ilanı platformu yaptı. Haberlerde katılımcı sayısı, anketin yapıldığı tarih ve yöntem yer almıyor.",
+          kaynaklar: [
+            { ad: "Ticaret Gazetesi · Haber", url: "https://ticaretgazetesi.com.tr/2026/12/07/her-dort-calisandan-biri-ikinci-is-arayisina-girebilir/", tip: "ikinci" },
+            { ad: "Foreks · Haber", url: "https://www.foreks.com/haber/detay/6b16819942c4cc79df1c6a85/PICNEWS/tr/calisanlarin-zam-beklentisi-12-puan-dustu-her-dort-calisandan-biri-ikinci-is-arayabilir-07-12-26/", tip: "ikinci" }
+          ]
+        },
+        {
+          id: "h4", kategori: "ai-hr", tarih: "8 Aralık", tur: "Araştırma",
+          baslik: "McLean & Company: Yapay zekâ İK'nın iş yükünü azaltmadan önce artıracak; İK'nın 2027'deki ilk önceliği yine lider geliştirme",
+          ozet: "Araştırma ve danışmanlık şirketi McLean & Company'nin 8 Aralık'ta yayımladığı 2027 İK Trendleri Raporu'na göre yapay zekânın İK'nın operasyonel yükünü hafifletmesi beklense de, fonksiyon genelinde uygulandıkça iş yükü önce artacak; süreçleri gözden geçirmek, veriyi hazırlamak ve kuralları kurmak gibi ön hazırlıklar ayrı zaman ve kaynak gerektiriyor. 1.002 katılımcılı ankette lider geliştirme üst üste üçüncü yıl İK'nın ilk önceliği oldu; işe alım ve kurum kültürünü şekillendirme ikinci ve üçüncü sıraya yükseldi.",
+          not: "Rapor, McLean'in kendi İK Trendleri Anketi'ne dayanıyor; tam metni üyelik gerektiriyor. Öncelik sıralaması ve ön hazırlıklarla ilgili ayrıntılar HR Dive'ın haberinden.",
+          kaynaklar: [
+            { ad: "McLean & Company · Rapor sayfası", url: "https://hr.mcleanco.com/research/ss/hr-trends-report-2027", tip: "resmi" },
+            { ad: "HR Dive · Haber", url: "https://hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018", tip: "ikinci" }
+          ]
+        },
+        {
+          id: "h5", kategori: "ta", tarih: "8 Aralık", tur: "Araştırma",
+          baslik: "Cielo: Büyük şirketlerin İK liderlerinin %35'i işe alımda yapay zekâyı nasıl kullandığını adaya ancak sorulursa anlatıyor",
+          ozet: "İşe alım hizmetleri şirketi Cielo'nun ABD, İngiltere ve Hindistan'da 2.500 ve daha fazla çalışanı olan kurumlardan 396 İK lideriyle yaptığı ankete göre kurumların %57'si işe alımda yapay zekâyı nasıl kullandığını adaylara tam olarak açıklıyor, %35'i ise ayrıntıyı yalnızca aday sorarsa veriyor. Adayın yapay zekâ kullanımının nerede kabul edilemez bir yanıltmaya dönüştüğü konusunda ortak bir çizgi yok; en sık verilen yanıt %32 ile mülakat sırasında anlık yapay zekâ desteği. Yapay zekâ destekli aday sahtekârlığına karşı kimlik doğrulama araçlarıyla önlem aldığını söyleyenler %39.",
+          not: "Anketi işe alım hizmeti satan bir şirket, Researchscape International ile birlikte 14 Temmuz–1 Eylül 2026'da yaptı. Katılımcılar rastgele seçilmediği için hata payı verilmiyor; sonuçlar sahtekârlığın gerçek yaygınlığını değil, liderlerin görüşlerini yansıtıyor.",
+          kaynaklar: [
+            { ad: "Cielo · Araştırma", url: "https://www.cielotalent.com/resources/research/talent-benchmark-4-signals-of-the-trust-gap/", tip: "resmi" }
+          ]
+        }
+      ],
+
+      /* 3 · SEKTÖREL GÖZLEM (editoryal yorum, haber değil) */
+      sinyal: {
+        baslik: "Ocak'a girerken ücret masası",
+        ingilizce: "Pay Pressure Heading into January",
+        metin: "Bu haftanın üç Türkiye haberi aynı takvime bakıyor: Ocak 2027. Asgari ücret görüşmeleri işçi tarafı masada olmadan başladı ve kararın ay sonuna kadar çıkması bekleniyor. Aynı hafta yayımlanan zam beklentisi araştırmasında çalışanların istediği ile bekledikleri arasında belirgin bir fark var; bu yıl ara zam almayanlar çoğunlukta ve maaşından memnun olmayan çalışanların önemli bir kısmı iş değiştirmeyi ya da ek gelir aramayı düşünebileceğini söylüyor. Ek gelir arayışı asgari ücretle çalışanlarda daha belirgin. Maliyet tarafında ise kadın ve genç çalışan istihdamına verilen prim desteğinin üç yıl daha sürecek olması, işe alımın işverene maliyetini etkileyen ve önceden bilinen bir kalem hâline geldi. Birlikte okunduğunda bu haberler, ocakta yürürlüğe girecek ücretin yalnızca bordro tutarını değil, aynı dönemde çalışanın kalma ya da ayrılma kararını da etkileyebileceğini gösteriyor.",
+        once: { ad: "Aralık", metin: "Asgari ücret görüşülüyor; çalışanlar istedikleri ile bekledikleri zam arasındaki farkı ölçüyor." },
+        sonra: { ad: "Ocak", metin: "Yeni ücret, prim desteği ve çalışanların kalma ya da ayrılma kararı aynı ayda buluşuyor." },
+        dayanak: ["h1", "h2", "h3"]
+      },
+
+      /* 4 · SAYILARLA GÜNDEM */
+      veri: {
+        id: "veri", kategori: "pa", tarih: "8 Aralık", tur: "Araştırma",
+        deger: "%54",
+        baslik: "SurveyMonkey: ABD'li çalışanların %54'ü, kimliği anlaşılır endişesiyle işyeri anketlerinde yanıtlarını geri tutuyor ya da yumuşatıyor",
+        metin: "Anket platformu SurveyMonkey'nin son bir yılda işyerinde anket yanıtlamış 862 ABD'li çalışanla yaptığı araştırmaya göre çalışanların %54'ü, kimliklerinin anlaşılmasından endişe ettikleri için anket yanıtlarını geri tutuyor ya da yumuşatıyor. \"Anonim\" diye etiketlenen bir işyeri anketinin gerçekten anonim olduğuna tamamen inananlar yalnızca %29. Ayrı bir soruda çalışanlar, anketin türüne göre ne kadar dürüst yanıt verdiklerini değerlendirdi (aşağıdaki karşılaştırma).",
+        karsilastirma: [
+          { etiket: "Anonim ankette tamamen dürüst olduğunu söyleyenler (%73)", deger: 73 },
+          { etiket: "İK'nın bireysel yanıtları, yöneticinin yalnızca ekip sonucunu gördüğü ankette (%63)", deger: 63 },
+          { etiket: "Anonim olmayan ankette (%57)", deger: 57 }
+        ],
+        orneklem: "Son bir yılda işyerinde anket yanıtlamış 862 tam ya da yarı zamanlı ABD'li çalışan (5–9 Kasım 2026; katılımcılar rastgele seçilmeyen bir çevrim içi panelden; şirketin istatistiksel modelle hesapladığı hata payı ±3,5 puan)",
+        ozet: "Araştırmada öne çıkanlar:",
+        maddeler: [
+          "Yanıtlarını geri tutanların kimliklerinin anlaşılmasıyla ilgili en sık endişeleri: yanlış anlaşılmak (%44), yöneticinin misillemesi (%40) ve terfi ya da ücretin etkilenmesi (%32).",
+          "Anonimliğin en önemli olduğu konular: uygunsuz davranış ya da haksız muamele bildirmek (%62), yönetici hakkında geri bildirim (%58) ve üst yönetim hakkındaki görüşler (%56).",
+          "Çalışanlara göre kimliği en çok ele veren şeyler belirli bir sorundan ya da şikâyetten söz etmek (%49) ve rol ya da iş geçmişi (%46). Güveni artıracak adımlar arasında giriş (login) zorunluluğunun kaldırılması %50 ile ilk sırada.",
+          "Çalışanların %74'ü, geri bildirimleri üzerine daha doğrudan aksiyon alınacaksa anonimliğin bir kısmından vazgeçebileceğini söylüyor.",
+          "Araştırmayı anket yazılımı satan bir şirket yaptı."
+        ],
+        kaynaklar: [
+          { ad: "SurveyMonkey · Basın bülteni", url: "https://www.surveymonkey.com/newsroom/new-surveymonkey-study-on-survey-anonymity/", tip: "resmi" },
+          { ad: "HR Dive · Haber", url: "https://hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995", tip: "ikinci" }
+        ]
+      },
+
+      /* 4b · SEKTÖRDEN (perakende ve iç giyim; herkese açık bilgi, yorum yok) */
+      sektorden: [
+        { tarih: "2026-11-26", sirket: "LC Waikiki", tur: "Ödül",
+          baslik: "TEGEP 12. Öğrenme ve Gelişim Ödülleri'nde LC Waikiki'ye ödüller",
+          metin: "TEGEP'in 26 Kasım'da sahiplerini bulan ödüllerinde LC Waikiki Kurumsal Akademi'nin PBL Gelişim Programı, kategorisindeki altın ödülün yanında \"En İyi Program\" ödülünü de aldı. Resmî listede LC Waikiki'nin Satış Gelişim Programı kategorisinde bir gümüş ödülü daha yer alıyor. (Terimler: RPA, tekrar eden iş adımlarının yazılım robotlarıyla otomatikleştirilmesi; \"citizen developer\", yazılımcı olmayan çalışanların bu tür araçlarla kendi çözümlerini geliştirmesi.)",
+          kazananlar: [
+            { sirket: "LC Waikiki Kurumsal Akademi", derece: "Altın", kategori: "Yetenek Gelişim Programı", proje: "PBL Gelişim Programı" },
+            { sirket: "LC Waikiki Öğrenme ve Gelişim Direktörlüğü", derece: "Altın", kategori: "İç Eğitmen, Mentör ve Koç Gelişim Programı", proje: "LC Wise Lider Mentorluğu Programı" },
+            { sirket: "LC Waikiki Kurumsal Akademi", derece: "Gümüş", kategori: "Kültür Dönüşümünü ve İşin Geleceğini Destekleyen Gelişim Programı", proje: "RPA Citizen Developer Gelişim Programı" }
+          ],
+          konular: ["egitim"],
+          kaynaklar: [{ ad: "TEGEP · 12. Öğrenme ve Gelişim Ödülleri kazananları", url: "https://www.tegep.org/tegep-ogrenme-ve-gelisim-odulleri?tab=gecmis-yillar-odullu-kurumlar", tip: "resmi" }] }
+      ],
+
+      /* 5 · YAKLAŞAN İK ETKİNLİKLERİ (tarihi geçenler sitede kendiliğinden gizlenir) */
+      etkinlikler: [
+        { ad: "Secretcv HR Summit · İK'nın Yıldızları Ödül Töreni", tur: "Zirve", baslangic: "2027-01-14", bitis: "2027-01-14", yer: "İstanbul · QNB Türkiye Kristal Kule",
+          aciklama: "Secretcv Group'un İK zirvesi ve \"İK'nın Yıldızları\" ödül töreni. Bu yılın programı henüz açıklanmadı.",
+          url: "https://secretcvhrsummit.com/", konular: ["ik"] },
+        { ad: "Digi HR Summit", tur: "Zirve", baslangic: "2027-02-04", bitis: "2027-02-04", yer: "İstanbul · Istanbul Marriott Hotel Asia Ataşehir",
+          aciklama: "İK gündemini ve İK analitiğini, yani İK'nın veriyi doğru kullanıp yorumlayarak yönetim gündemine girmesini öne çıkaran zirve.",
+          url: "https://www.digihrsummit.org/en/", konular: ["ik"] },
+        { ad: "9. Çalışan Deneyimi Zirvesi", tur: "Zirve", baslangic: "2027-03-24", bitis: "2027-03-24", yer: "İstanbul · Sheraton Grand Ataşehir",
+          aciklama: "HRdergi'nin zirvesi; kişiselleştirilmiş çalışan deneyiminin şirketlerde nasıl somutlaştığı, yeni nesil yaklaşımlar ve 2027'nin öne çıkan İK trendleri konuşulacak.",
+          url: "https://hrdergi.com/9-calisan-deneyimi-zirvesi", konular: ["tce", "ik"] },
+        { ad: "The Age of Longevity Zirvesi", tur: "Zirve", baslangic: "2027-04-15", bitis: "2027-04-15", yer: "İstanbul · Sheraton Grand Ataşehir",
+          aciklama: "HRdergi'nin \"Uzun Yaşam, Uzun Kariyer\" temalı zirvesi; 40–60 yıla uzayan kariyerler, EYT sonrası işgücü, yaş çeşitliliği, yaşam boyu öğrenme ve aynı işyerinde beş kuşağı yönetmek konuşulacak.",
+          url: "https://hrdergi.com/the-age-of-longevity-zirvesi", konular: ["ik", "egitim"] },
+        { ad: "Global HR Summit 2027", tur: "Zirve", baslangic: "2027-05-04", bitis: "2027-05-05", yer: "İstanbul · Mandarin Oriental Bosphorus",
+          aciklama: "\"İnsan, Teknoloji ve İşin Yeni Dönemi\" temalı zirvenin yedinci buluşması; liderlik, işin geleceği ve dijital, çalışan bağlılığı, kurum kültürü ve işveren markası ile sürdürülebilirlik ve kurumsal iyi oluş başlıklarında oturumlar var.",
+          url: "https://globalhrsummit.org/en", konular: ["ik", "liderlik", "tce", "isveren"] },
+        { ad: "New HR Summit 2027", tur: "Zirve", baslangic: "2027-09-22", bitis: "2027-09-22", yer: "İstanbul · Wyndham Grand İstanbul Levent",
+          aciklama: "Crenvo İK'nın düzenlediği İK konferansı (Webrazzi'nin etkinlik sayfasında duyuruluyor); 2027 programı henüz açıklanmadı.",
+          url: "https://webrazzi.com/etkinlik/2027/new-hr-summit/", konular: ["ik"] }
+      ]
+    },
     {
       no: 7,
       donem: "30 Kasım – 6 Aralık 2026",
